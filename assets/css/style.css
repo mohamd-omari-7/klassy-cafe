@@ -1,0 +1,209 @@
+body{
+    margin: 0%;
+font-family: 'Poppins', sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    list-style: none;
+    margin: 30px;
+}
+nav ul li{
+    margin: 15px;
+    margin-top: 0;
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 20px;
+   padding: 10px 15px;
+   border-radius: 25px;
+   color: black;
+}
+nav ul li a:hover{
+    background-color: #fb5849;
+    color: white;
+
+}
+.home{
+    color: #fb5849;
+}
+nav h1{
+    margin-left: 50px;
+}
+.a1{
+    display: flex;
+}
+.a{
+     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: url(/assets/images/top-left-bg.jpg);
+    width: 30%;
+    height: 80vh;
+}
+.a h1{
+    font-family: 'Dancing Script' , cursive;
+    
+    font-size: 60px;
+    margin-top: 50%;
+    color: white;
+}
+.a p{
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    color: white;
+    margin-top: 0;
+}
+.a1 img{
+    width: 70%;
+    height: 80vh;
+}
+.a button{
+    color: #fb5849;
+    font-size: 13px;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    width: 180px;
+}
+.a button{
+    cursor: pointer;
+}
+.b1{
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.b{
+    margin-left:100px ;
+    width: 45%;
+
+}
+.b img{
+    margin: 10px;
+
+}
+#imgabout{
+    height: 400px;
+    margin-right: 100px;
+    margin-top: 30px;
+}
+#pa{
+    color: #fb5849;
+}
+.d1{
+    margin-left: 0;
+    margin-top: 120px;
+    text-align: center;
+    justify-content: center;
+}
+.d1 h3{
+    color: #fb5849;
+}
+.d{
+    margin-top: 0;
+    margin-left: 70px;
+    display: flex;
+
+}
+.chefs {
+    padding: 10px;
+    border: 2px solid rgb(206, 202, 202);
+    margin: 40px;
+
+}
+.contact{
+    height: 670px ;
+    margin-top: 70px;
+    display: flex;
+    background-image: url(/assets/images/reservation-bg.jpg);
+    color: white;
+}
+.left{
+    margin-left: 170px;
+}
+
+.left p{
+    width: 80%;
+    color: rgb(189, 185, 185);
+}
+.left h5{
+    color: #fb5849;
+    margin-top: 15%;
+}
+.number{
+    display: flex;
+
+}
+.num{
+    font-size: 12px;
+    background-color: white;
+    color: black;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+    margin-left: 0px;
+}
+.right{
+    margin-top: 5%;
+    background-color: white;
+    padding: 20px;
+    width: 40%;
+    height: 380px;
+    margin-right: 170px;
+    border-radius: 10px;
+}
+.right h1{
+    color: black;
+    text-align: center;
+}
+input{
+    width: 165px;
+    padding: 10px;
+    margin: 3px;
+    border-radius: 10px;
+    border: 3px solid rgb(189, 185, 185) ;
+    outline: none;
+}
+input:hover{
+    border: 3px solid #fb5849;
+    background-color: rgb(189, 185, 185);
+}
+input:focus{
+    border: 3px solid ;
+    border-color: #fb5849;
+    background-color: rgb(189, 185, 185);
+}
+#Message{
+    width: 367px;
+    height: 100px;
+}
+.right button{
+    width: 390px;
+    padding: 15px 10px;
+    background-color: #fb5849;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-left: 5px;
+    margin: 10px;
+}
+footer{
+    background-color: #fb5849;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
