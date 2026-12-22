@@ -128,7 +128,7 @@ nav h1{
     height: 670px ;
     margin-top: 70px;
     display: flex;
-    background-image: url(/assets/images/reservation-bg.jpg);
+    background-image: url("../images/reservation-bg.jpg");
     color: white;
 }
 .left{
