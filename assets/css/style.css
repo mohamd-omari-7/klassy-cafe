@@ -47,7 +47,7 @@ nav h1{
     align-items: center;
     justify-content: center;
     text-align: center;
-    background-image: url(/assets/images/top-left-bg.jpg);
+    background-image: url("/assets/images/top-left-bg.jpg");
     width: 30%;
     height: 80vh;
 }
